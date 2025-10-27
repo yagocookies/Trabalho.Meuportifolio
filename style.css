@@ -1,0 +1,176 @@
+body{
+    margin: 0;
+}
+
+.container{
+    display: grid;
+}
+
+header{
+    grid-column-start: 1;
+    grid-column-end: 12;
+    background-color: rgb(255, 145, 0);
+}
+
+/* Posicionamento do Menu e estilo */
+.menu{
+    grid-column-start: 3;
+    grid-column-end: 12;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* alocando a foto no site */
+.foto{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    
+}
+
+.foto img {
+    width: 100%;
+    max-width: 400px; /* limita o tamanho máximo */
+    height: auto; /* mantém a proporção */
+}
+
+.conteudo{
+    grid-column-start: 4;
+    grid-column-end: 12;
+    padding-left: 10px;
+    padding-right: 10px;
+    text-align: justify;
+}
+
+/* cor do Sub titulo */
+.conteudo h1{
+    color: rgb(255,145,0);
+}
+
+footer{
+    grid-column-start: 1;
+    grid-column-end: 12;
+    background-color: rgb(255, 145, 0);
+    justify-content: center;
+    align-items: center;
+    font-size: 8px;
+    height: 50px;
+    color: rgb(255, 255, 255);
+}
+
+ul{
+    list-style-type: none;
+    color:rgb(255, 145, 0);
+    
+}
+
+a, a:link{
+    text-decoration: none;
+    padding: 6px 20px;
+    border: solid rgb(255, 107, 62) 1px;
+    
+}
+
+/* Estilizando o Menu */
+a:hover {
+    background-color: #fcb97a;
+    color: white;
+}
+
+li{
+    float: left;
+}
+
+/* Estilo dos títulos das seções */
+#formacao h2,
+#experiencia h2 {
+    color: rgb(255, 145, 0);
+    border-bottom: 2px solid rgb(255, 145, 0);
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Estilo das listas */
+.lista-formatada {
+    list-style-type: disc;
+    padding-left: 30px;     /* recuo */
+    margin-bottom: 20px;
+    color: #333;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;       /* espaçamento entre linhas */
+    background-color: #f9f9f9;
+    border-left: 4px solid rgb(255, 145, 0);
+    border-radius: 8px;
+    padding: 15px;
+}
+
+/* Cada item da lista */
+.lista-formatada li {
+    float: none;
+    margin-bottom: 8px;
+}
+
+/* Destaque nos títulos dentro das listas */
+.lista-formatada li strong {
+    color: rgb(0, 0, 0);
+}
+
+#contato {
+    grid-column: 1 / 5;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-left: 4px solid rgb(255, 145, 0);
+    border-radius: 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#contato h2 {
+    color: rgb(255, 145, 0);
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#formContato {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formContato label {
+    font-weight: bold;
+}
+
+#formContato input,
+#formContato textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+#formContato button {
+    background-color: rgb(255, 145, 0);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#formContato button:hover {
+    background-color: rgb(230, 120, 0);
+}
+
+.status {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    color: green;
+}
